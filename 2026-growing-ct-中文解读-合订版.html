@@ -524,7 +524,7 @@
 <li data-page-node-id="qUPJu9YrePK6TH4tmBMAde"><a href="#chapter-CC04" class="nav-link" data-page-node-id="N0ANgtPzxSD4qLBuXk8KRg"><span class="nav-chapter" data-page-node-id="f02IuOOedvak96ifEjbY7U">CC04</span><span class="nav-title" data-page-node-id="FKDoSmRKDAKvCWAcmsDBlh">第一步：数据提取 —— 从 \(\texttt{Planck18}\) 获得“标准参照系”</span></a></li>
 <li data-page-node-id="ODRpyUOHPBkgZoX4voxyLL"><a href="#chapter-CC05" class="nav-link" data-page-node-id="ndidUyivmF5BU1qWsxuBND"><span class="nav-chapter" data-page-node-id="B1G8i0H2ELgZnRH9Ale4Yr">CC05</span><span class="nav-title" data-page-node-id="cRSrO41i5fzQqbMVPp1nPx">一、为什么选择 Sigmoid 函数？—— 一个“主观但合理”的假设</span></a></li>
 <li data-page-node-id="0fmMtxuZph7d4IQutSfqBB"><a href="#chapter-CC06" class="nav-link" data-page-node-id="Nj67bfK7zyi45nhYJCNxgj"><span class="nav-chapter" data-page-node-id="0aGrCOg9rAXJVfF6CQTwJI">CC06</span><span class="nav-title" data-page-node-id="CqaOcQZ9RFLsEeZ076Hbuy">第一步：宇宙学时间与基准时刻的全面重绘</span></a></li>
-<li data-page-node-id="SDlACY4x3puEHEbnER9R5K"><a href="#chapter-CC07" class="nav-link" data-page-node-id="2FrVXztbx9wMY4hBbTGtUu"><span class="nav-chapter" data-page-node-id="a7gARq9bKFPrd9fYSXMQa7">CC07</span><span class="nav-title" data-page-node-id="6wFhDzP0g52GvpjItLElGE">第一部分：数学上——如何修改爱因斯坦场方程？</span></a></li>
+<li data-page-node-id="SDlACY4x3puEHEbnER9R5K"><a href="#chapter-CC07" class="nav-link" data-page-node-id="2FrVXztbx9wMY4hBbTGtUu"><span class="nav-chapter" data-page-node-id="a7gARq9bKFPrd9fYSXMQa7">CC07</span><span class="nav-title" data-page-node-id="6wFhDzP0g52GvpjItLElGE">第一部分：几何上——为什么 \(Gc^2=P\) 是被逼出来的</span></a></li>
 <li data-page-node-id="UaoDADnKcgmQ4XOqm2hegT"><a href="#chapter-CC08" class="nav-link" data-page-node-id="Tr2ghKRYBt6UvCVbVrfZNJ"><span class="nav-chapter" data-page-node-id="Uc9XVHyH0FQLzY8T86ZlHC">CC08</span><span class="nav-title" data-page-node-id="tIDSSLa04S8ngC5hD21TAj">第一部分：ZLZT 原初宇宙 —— 零光速、零温度的“反向开端”</span></a></li>
 <li data-page-node-id="XDux44D0V8ymty4qz2U9dS"><a href="#chapter-CC09" class="nav-link" data-page-node-id="BYEB5kxPGCXB9rqAXPZhku"><span class="nav-chapter" data-page-node-id="QBgtUnJy86Y5fqcBvPEMEL">CC09</span><span class="nav-title" data-page-node-id="Pr33rAf1IM1FLOWUBBRErz">第一部分：物质局部聚集如何驱动 \(c(t)\) 增长？—— 正反馈循环的物理图像</span></a></li>
 <li data-page-node-id="1N0MIBDfJktDG2wmxY37qn"><a href="#chapter-CC10" class="nav-link" data-page-node-id="FjSmBDeozaKBzipNXSeA2t"><span class="nav-chapter" data-page-node-id="4FfNkobJ0yvoue6OO4Cjrw">CC10</span><span class="nav-title" data-page-node-id="aN1C4gAMnewMGp5XNcLafY">一、历史测量精度：从“千米每秒”到“米每秒”的百年进步</span></a></li>
@@ -1380,162 +1380,209 @@ P_{\rm planet}(z) \propto (1+z)^{4\beta}
     <section id="chapter-CC07" class="chapter" data-page-node-id="N7xAN6wXnabClOM6ZxwROR">
         <div class="chapter-header" data-page-node-id="WFrvF0guLsX3Iws5uXEvHK">
             <span class="chapter-badge" data-page-node-id="Ty1WewZdkIbe3QZgJmHCmu">CC07</span>
-            <h2 class="chapter-title" data-page-node-id="BZGIALjaTWNKSMg1e3Fi3o">第一部分：数学上——如何修改爱因斯坦场方程？</h2>
+            <h2 class="chapter-title" data-page-node-id="BZGIALjaTWNKSMg1e3Fi3o">第一部分：几何上——为什么 \(Gc^2=P\) 是被逼出来的</h2>
         </div>
         <div class="chapter-body" data-page-node-id="hdRzndnjvGQrz6WIHn12Ft">
-<p>在论文的 <strong>Section 8（修正的 \(G_{\mu\nu}\)、常数 \(P\) 与 LEM-SCDF 场）</strong> 中，作者完成了四项极具雄心的任务：<strong>数学上</strong>修改爱因斯坦场方程，<strong>历史上</strong>还原爱因斯坦的心境并揭示一个被错过的转折点，<strong>物理上</strong>论证一个超光速场的必然存在，以及<strong>宇宙学上</strong>在 Friedmann 层面重新解读常数 \(P\) 的锁定作用。以下按原文逻辑分步解说。</p>
+<p>在论文的 <strong>Section 8</strong> 中，作者完成了六项任务：<strong>几何上</strong>说明 \(Gc^2=P\) 不是选出来的而是被黎曼几何逼出来的；<strong>数学上</strong>修改爱因斯坦场方程；<strong>守恒上</strong>给出物质、能量与真空三者之间的记账规则；<strong>历史上</strong>还原爱因斯坦被错过的半步；<strong>物理上</strong>论证一个全局同步场的必然存在；<strong>宇宙学上</strong>在 Friedmann 层面重读常数 \(P\) 的锁定作用。以下按原文逻辑分步解说。</p>
 <hr />
-<h3>第一部分：数学上——如何修改爱因斯坦场方程？</h3>
-<p>作者从宏观公设 \(G(t)c(t)^2 = P\) 出发，采用直接代入法修改场方程。</p>
-<p><strong>第 1 步：代入标准场方程</strong>
-标准爱因斯坦场方程（无宇宙常数）为：
+<h3>第一部分：几何上——为什么 \(Gc^2=P\) 是被逼出来的</h3>
+<p>这是本次修订新增的立论起点，也是整节的地基。它回答了一个此前悬空的问题：凭什么只能是 \(Gc^2=P\)？</p>
+<p><strong>第 1 步：几何只有一个刚度系数</strong></p>
+<p>黎曼几何中，爱因斯坦-希尔伯特作用量只有一个系数：</p>
 \[
-G_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}
+S_{\rm EH}=\frac{c^4}{16\pi\, G}\int R\sqrt{-g}\,d^4x
 \]
-将 \(G(t) = P / c(t)^2\) 代入：
+<p>这个前置因子 \(c^4/G\) 就是<strong>时空的弹性模量</strong>，记作 \(S\)。它不是一个比喻性的说法：量纲上它就是一“力”，数值上等于普朗克力 \(F_P=c^4/G\)。场方程于是可以读成一条<strong>响应律</strong>：</p>
 \[
-G_{\mu\nu} = \frac{8\pi (P / c^2)}{c^4} T_{\mu\nu} = \frac{8\pi P}{c^6} T_{\mu\nu}
+\text{曲率}=\frac{\text{源}}{\text{刚度}}
 \]
-此为论文的 <strong>Eq. (8.2)</strong>。</p>
-<p><strong>第 2 步：建立与牛顿极限的兼容性</strong>
-在弱场、低速近似下，利用 \(E = mc^2\)，作者将能量-动量张量 \(T_{\mu\nu}\) 近似替换为物质密度张量 \(M_{\mu\nu}\)：
+<p><strong>第 2 步：源有两种记法，于是有两个响应系数</strong></p>
+<p>源既可以记成能量密度 \(u\)，也可以记成质量密度 \(\rho\)，两者由汇率 \(u=\rho\, c^2\) 相连（这正是 \(E=mc^2\)）。对应的两个响应系数为：</p>
 \[
-G_{\mu\nu} \approx \frac{8\pi P}{c^6} \cdot M_{\mu\nu} \cdot c^2 = \frac{8\pi P}{c^4} M_{\mu\nu}
+\kappa_E=\frac{8\pi\, G}{c^{4}}=\frac{8\pi}{S}\,,\qquad
+\kappa_m=\frac{8\pi\, G}{c^{2}}=\kappa_E\, c^2
 \]
-此为 <strong>Eq. (8.3)</strong>。</p>
-<p><strong>第 3 步：排除其他幂律形式</strong>
-作者检查了 \(Gc = P\)、\(Gc^3 = P\)、\(Gc^4 = P\) 等替代假设，发现它们无法使场方程在牛顿极限下保持物理一致性。只有 \(Gc^2 = P\) 能保证爱因斯坦场方程的右边在弱场极限下自洽。因此，<strong>这个幂律不是随意选择的，而是被场方程本身的结构所强制要求的</strong>。</p>
-<p><strong>第 4 步：用 \(\mu_0\) 和 \(\varepsilon_0\) 重写</strong>
-利用 \(c^2 = 1/(\mu_0\varepsilon_0)\)，作者将 Eq. (8.2) 改写为：
+<p>此为 <strong>Eq. (8.1a)</strong>。\(\kappa_E\) 是“单位能量密度弯出多少曲率”，\(\kappa_m\) 是“单位质量密度弯出多少曲率”。</p>
+<p><strong>第 3 步：二者相乘是恒等式，不是动力学定律</strong></p>
 \[
-G_{\mu\nu} = 8\pi P \cdot \mu_0(t)^3 \cdot \varepsilon_0(t)^3 \cdot T_{\mu\nu}
+S\, \kappa_m=\frac{c^{4}}{G}\cdot\frac{8\pi\, G}{c^{2}}=8\pi\, c^2
 \]
-此为 <strong>Eq. (8.4)</strong>。这个形式将时空曲率与真空电磁参数直接耦合，为后续 LEM-SCDF 的引入奠定了基础。</p>
-<p><strong>第 5 步：给出 \(P\) 的物理含义</strong>
-通过对 Eqs. (8.2)–(8.4) 的联立，作者得到：
+<p>此为 <strong>Eq. (8.1b)</strong>。</p>
+<p>这个式子只依赖两件事：<strong>几何只承认一个刚度系数</strong>，<strong>物质与能量只差一个汇率 \(c^2\)</strong>。因此 \(S\)、\(\kappa_m\)、\(Gc^2\) 三者之中，<strong>最多只有一个能被独立取定，另外两个自动随之确定</strong>。这就是“三者任取其一，另外两个自动成立”的出处。</p>
+<p><strong>第 4 步：幂律判据，\(n=-2\) 是唯一解</strong></p>
+<p>若设 \(G\propto c^{n}\)，则</p>
 \[
-P = \frac{c(t)^6 G_{\mu\nu}}{8\pi T_{\mu\nu}} \approx \frac{c(t)^4 G_{\mu\nu}}{8\pi M_{\mu\nu}}
+S\propto c^{4-n},\qquad \kappa_m\propto c^{n-2}
 \]
-此为 <strong>Eq. (8.5)</strong>。作者将 \(P\) 定义为“宇宙耦合常数”——它联通了质能分布、时空曲率与光速这三个层级。<strong>\(P\) 既不是能量，也不是曲率，而是它们之间的“兑换率”</strong>。</p>
+<p>要让刚度随光速按六次幂增长（\(S\propto c^{6}\)），又让单位质量密度所产生的曲率按 \(c^{-4}\) 下降（\(\kappa_m\propto c^{-4}\)），<strong>当且仅当 \(n=-2\)</strong>。这不是二选一的偏好问题，是联立后的唯一解。</p>
+<p><strong>第 5 步：同一关系的三个面</strong></p>
+\[
+G\, c^2=\boldsymbol{P}\quad\Longleftrightarrow\quad S=\frac{c^{4}}{G}=\frac{c^{6}}{P}\propto c^{6}\quad\Longleftrightarrow\quad \kappa_m=\frac{8\pi\, P}{c^{4}}\propto c^{-4}
+\]
+<p>此为 <strong>Eq. (8.1c)</strong>。</p>
+<p><strong>“三者任取其一”的实质是：这是一条关系的三张面孔，不是一个公设加两条推论。</strong> 归结成一句话：<strong>光速上升，真空变硬，同样一块物质弯出的曲率变小。</strong></p>
+<p><strong>第 6 步：\(c\) 为常数时，逐项退回爱因斯坦原式</strong></p>
+<p>当 \(c\) 被视为常数，\(P\) 退化为定值 \(G_0c_0^2\)，刚度 \(S\) 与响应 \(\kappa_m\) 都变成常数，Eq. (8.2)–(8.7) 逐项退化为爱因斯坦原场方程与标准 Friedmann 方程。<strong>广义相对论因此是本框架的精确极限，而不是被修改的对象。</strong> 这一句是本节对“你们是在改 GR 吗”这类质疑的正面回答。</p>
 <hr />
-<h3>第二部分：历史上——被错过的转折点：爱因斯坦的“半步之遥”</h3>
-<p>作者插入了一段带有 <strong>“旁注”标记（\(\triangleright \triangleright \triangleright\)）</strong> 的史学分析，揭示了一个被物理学史忽视的关键线索：</p>
+<h3>第二部分：数学上——如何修改爱因斯坦场方程？</h3>
+<p><strong>第 1 步：代入标准场方程</strong></p>
+<p>将 \(G(t)=P/c(t)^2\) 代入标准场方程：</p>
+\[
+G_{\mu\nu} = \frac{8\pi\, G(t)}{c(t)^4} T_{\mu\nu} = \frac{8\pi\, P}{c(t)^6} T_{\mu\nu}
+\]
+<p>此为 <strong>Eq. (8.2)</strong>。</p>
+<p><strong>第 2 步：两种读法必须分开，不能混用</strong></p>
+<p>修订后的正文明确区分：用能量密度 \(u\) 记，系数是 \(\kappa_E=8\pi P/c^6\)；用质量密度 \(\rho\) 记，系数是 \(\kappa_m=8\pi P/c^4\)。两者只差一个 \(c^2\)，即汇率本身。</p>
+<p>由于<strong>“同一团物质弯出多少曲率”才是可观测的物理量</strong>，正文统一采用质量密度记法，并给出无量纲曲率比：</p>
+\[
+\frac{R(t)}{R_0}=\frac{\rho_m(t)}{\rho_{m,0}}\left(\frac{c_0}{c(t)}\right)^{4}
+\]
+<p>此为 <strong>Eq. (8.2a)</strong>。于是：早期星系形成期（\(1+z=25\)，\(c=c_0/25\)）曲率放大 \(25^4\approx3.9\times10^{5}\) 倍；CMB 期（\(1+z=1100\)，\(c=c_0/1100\)）放大 \(1100^4\approx1.5\times10^{12}\) 倍。</p>
+<p>（旧稿中的 \(25^6\)、\(1100^6\) 属于“固定能量密度”的记法，与本节统一口径差一个 \(c^2\)，已改为 \(c^{-4}\)，避免同一小节出现两个互相矛盾的数字。）</p>
+<p><strong>第 3 步：弱场、低速极限</strong></p>
+<p>在弱场、低速近似下，利用 \(E=mc^2\) 把 \(T_{\mu\nu}\) 换成物质密度张量 \(M_{\mu\nu}\)：</p>
+\[
+G_{\mu\nu}\approx\frac{8\pi\, P}{c^{6}}\cdot M_{\mu\nu}\cdot c^{2}=\frac{8\pi\, P}{c^{4}}M_{\mu\nu}
+\]
+<p>此为 <strong>Eq. (8.3)</strong>。它给出“单位质量密度所弯出的曲率 \(\kappa_m=8\pi P/c^4\)”，与 Eq. (8.1a)、Eq. (8.2a) 完全同口径。</p>
+<p><strong>第 4 步：这一步是代数恒等式，不是证明</strong></p>
+<p>修订后的正文特意纠正了旧稿的一个逻辑漏洞。从 (8.2) 到 (8.3) 只用了一次汇率 \(u=\rho c^2\)，所以它对<strong>任何</strong>幂律 \(G\propto c^{n}\) 都成立，幂次只是挪到了系数里。因此，“两种写法互相一致”<strong>不能</strong>用来证明 \(Gc^2=P\)。</p>
+<p>真正钉住它的是两件事的组合：几何恒等式 (8.1b) 加唯一物理要求 (8.1c)，即 \(S\propto c^6\)、\(\kappa_m\propto c^{-4}\)。作者由此得出一个更强也更准确的判断：<strong>\(Gc^2=P\) 已然内嵌在黎曼几何与爱因斯坦场方程之中</strong>，而不是一个外加的假设。</p>
+<p><strong>第 5 步：备选幂律为何被排除</strong></p>
+<p>虽然\(Gc=P\)、\(Gc^3=P\)、\(Gc^4=P\) 在代数上<strong>全部通得过</strong>同一套代入；它们被排除的理由<strong>只在物理</strong>：这些诸如\(Gc=P\)、\(Gc^3=P\)、\(Gc^4=P\)之类的替代幂律形式，会使得物理一致性消失，即缺乏物理上合理的解释。</p>
+<p><strong>第 6 步：用 \(\mu_0\)、\(\varepsilon_0\) 重写</strong></p>
+<p>利用 \(c^2=1/(\mu_0\varepsilon_0)\)，即 \(c^6=1/(\mu_0^3\varepsilon_0^3)\)：</p>
+\[
+G_{\mu\nu} = 8\pi\, P\cdot \mu_0(t)^3\cdot \varepsilon_0(t)^3\cdot T_{\mu\nu}
+\]
+<p>此为 <strong>Eq. (8.4)</strong>。时空曲率由此直接与真空电磁参数耦合，为 LEM-SCDF 的引入铺路。</p>
+<p><strong>第 7 步：\(P\) 的物理含义</strong></p>
+<p>由 (8.2)–(8.4) 联立：</p>
+\[
+P = \frac{c(t)^6 G_{\mu\nu}}{8\pi\, T_{\mu\nu}} \approx \frac{c(t)^4 G_{\mu\nu}}{8\pi\, M_{\mu\nu}}
+\]
+<p>此为 <strong>Eq. (8.5)</strong>。\(P\) 被定义为“宇宙耦合常数”，它联通质能分布、时空曲率与光速三个层级；<strong>它既不是能量，也不是曲率，而是它们之间的兑换率</strong>。</p>
+<hr />
+<h3>第三部分：守恒上——物质、能量与真空的记账规则</h3>
+<p>这是本次修订新增的第二块核心，也是全节最“硬”的技术部分。它解决的是一个无法回避的追问：既然改了场方程，源项还守恒吗？</p>
+<p><strong>第 1 步：Bianchi 恒等式是几何事实，不是可选项</strong></p>
+<p>\(\nabla_\mu G^{\mu\nu}\equiv0\) 只用到度规相容性与黎曼张量的对称性，与有没有物质无关。因此<strong>不能否认它</strong>——否认它等于放弃黎曼几何，也就放弃了“引力即曲率”这一整座地基。</p>
+<p><strong>第 2 步：于是必须给源项一个账本</strong></p>
+<p>对修正后的场方程取散度，并允许一个随时间变化的真空项：</p>
+\[
+G_{\mu\nu}+\Lambda_{\rm eff}(t)\, g_{\mu\nu}=\frac{8\pi\, P}{c(t)^{6}}T_{\mu\nu}
+\]
+<p>此为 <strong>Eq. (8.3a)</strong>。两边取散度得到：</p>
+\[
+\nabla_\mu T^{\mu\nu}=6\,(\partial_\mu\ln c)\,T^{\mu\nu}-\frac{c^{6}}{8\pi\, P}\,\partial^{\nu}\Lambda_{\rm eff}
+\]
+<p>此为 <strong>Eq. (8.3b)</strong>。</p>
+<p><strong>第 3 步：第一种分支——“保曲率”支，被否掉</strong></p>
+<p>右式第一项 \(6(\partial_\mu\ln c)T\) 对应 \(u\propto c^{6}/a^{3}\)：能量密度增长得刚好够快，使 \(G_{\mu\nu}\propto u/c^{6}\) 在 \(c\) 上升时保持不变。这一支与第 9 节的物质守恒公设冲突，故明确弃用。</p>
+<p><strong>第 4 步：第二种分支——“保物质”支，被采用</strong></p>
+<p>物质守恒要求 \(\rho_{\rm aps}\, a^{3}=\mathrm{const}\)，而 \(u=\rho_{\rm aps}\, c^{2}\)，于是：</p>
+\[
+u\propto \frac{c^{2}}{a^{3}}\quad\Longrightarrow\quad G_{\mu\nu}\propto\frac{u}{c^{6}}\propto\frac{c^{-4}}{a^{3}}
+\]
+<p>此为 <strong>Eq. (8.3c)</strong>。这正是第 7 节的物理图像：<strong>同一团物质分布所产生的曲率按 \(c^{-4}\) 衰减</strong>，故时空曲率自 \(z_0\) 经 \(z_1\)、\(z_2\) 到 \(z_3\) 单调下降。</p>
+<p><strong>第 5 步：差额不是自由参数，而是被定死的</strong></p>
+<p>把 (8.3c) 与几何要求 (8.3b) 对照，缺口恰为 \(4(\partial_\mu\ln c)T^{\mu\nu}\)。它的来历可以这样读：\(c^6\) 对 \(c^2\)，差四个 \(c\)，即<strong>两次 \(c^2\) 换算</strong>（一次来自 \(E=mc^2\)，一次来自刚度 \(c^4/G\)）。这个差额不由人挑，而由“\(\rho_{\rm aps}a^3=\mathrm{const}\)”唯一确定，并记在真空项上：</p>
+\[
+\frac{c^{6}}{8\pi\, P}\,\partial^{\nu}\Lambda_{\rm eff}=4\,(\partial_\mu\ln c)\,T^{\mu\nu}
+\]
+<p>此为 <strong>Eq. (8.3d)</strong>。</p>
+<p><strong>第 6 步：一句话的物理读法</strong></p>
+<p><strong>时空越刚，弯它越贵；贵的部分由真空付账。</strong> 于是四件事同时成立：</p>
+<ul>
+<li>物质守恒（\(\rho_{\rm aps}a^3\) 恒定）；</li>
+<li>能量不守恒（“多出来”的能量记在 LEM-SCDF 的应力上）；</li>
+<li>Bianchi 恒等式原封不动，广义相对论仍是精确框架；</li>
+<li>当今宇宙的加速膨胀不再是额外假设，而是这项记账的观测面。</li>
+</ul>
+<p>（这也解释了上一版导读里那个容易混淆的问题：为什么 \(u\) 有两个标度 \(c^{2}/a^{3}\) 与 \(c^{6}/a^{3}\)。前者是“物质的账”，后者是“曲率的账”，两者相差 \(c^4\)，而这个差额必须有主。）</p>
+<hr />
+<h3>第四部分：历史上——被错过的转折点：爱因斯坦的“半步之遥”</h3>
+<p>作者插入了一段带 <strong>“旁注”标记（\(\triangleright \triangleright \triangleright\)）</strong> 的史学分析：</p>
 <p><strong>1. 静态宇宙的认知牢笼（1915–1929）</strong></p>
-<p>1915 年爱因斯坦写下场方程时，他和所有当代物理学家都深信宇宙是<strong>静态的</strong>——“静止宇宙”是当时不容置疑的范式。在这个框架下，根本不可能去思考 \(G\) 或 \(c\) 随时间变化的问题。直到 1929 年哈勃发现宇宙膨胀，这种认知禁锢才被打破，但那时 \(G\) 和 \(c\) 的恒定性已经作为“默认假设”被固化了。</p>
-<p><strong>2. 爱因斯坦的“半步之遥”——如果他在 1915 年定义了 \(P\)</strong></p>
+<p>1915 年爱因斯坦写下场方程时，“静止宇宙”是当时不容置疑的范式。在这个框架下，根本不可能去思考 \(G\) 或 \(c\) 随时间变化。直到 1929 年哈勃发现膨胀，禁锢才被打破，但 \(G\)、\(c\) 的恒定性已作为“默认假设”固化。</p>
+<p><strong>2. 爱因斯坦的“半步之遥”</strong></p>
 <ul>
-<li>爱因斯坦是全世界<strong>第一个从根本上不相信 \(G\) 是独立量的人</strong>。在他看来，引力是时空几何的体现，\(G\) 只是一个“换算系数”。</li>
-<li>如果他当时迈出那半步——把 \(G\) 从方程中消去，直接写成 \(P = Gc^2\)——那么从 1915 年起，物理学家面对的就是一个<strong>已经去掉了 \(G\)</strong> 的场方程：\(G_{\mu\nu} = 8\pi P \cdot T_{\mu\nu} / c^6\)。</li>
-<li>这意味着，任何想要思考“常数是否可变”的人，面对的不再是 \(G\) 和 \(c\) 两个纠缠的变量，而是一个常数 \(P\) 和一个可变的 \(c\)。<strong>思考“光速是否可变”的门槛会被极大地降低。</strong></li>
+<li>他是第一个从根本上不相信 \(G\) 是独立量的人：引力是时空几何，\(G\) 只是一个换算系数。</li>
+<li>他保留 \(G\)，主要是为了让方程在弱场、低速下退化为牛顿引力，而非理论上的必然。</li>
+<li>若他当年迈出那半步，把 \(G\) 从方程中消去，写成 \(P=Gc^2\)，那么此后所有人面对的就只有一个常数 \(P\) 和一个可变的 \(c\)——<strong>思考“光速是否可变”的门槛会被极大降低</strong>。</li>
 </ul>
-<p><strong>3. 狄拉克 1937 年的错位——如果他面对的是 \(P\) 而非 \(G\)</strong></p>
-<ul>
-<li>1937 年，狄拉克注意到了大数巧合，其结论是 <strong>\(G\) 可能在随时间变化</strong>，即 \(G(t) \propto 1/t\)。</li>
-<li><strong>但如果爱因斯坦在 1915 年就已经定义了 \(P = Gc^2\)，狄拉克面对的就是两个可能的变量——\(P\) 和 \(c\)。他会更自然地考虑：也许不是 \(G\) 在变，而是 \(c\) 在变？或者两者都在变，但乘积 \(P\) 不变？</strong></li>
-<li>狄拉克在 1938 年的后续论文中确实考虑了 \(c\) 的变化，但他没有走远，因为他没有 \(Gc^2 = P\) 这个框架来锚定他的思考。</li>
-</ul>
-<p><strong>4. 为什么这个问题被“错过去了”？</strong></p>
+<p><strong>3. 狄拉克 1937 年的错位</strong></p>
+<p>1937 年狄拉克从大数巧合出发，结论是 \(G\) 可能随时间变化（\(G(t)\propto 1/t\)）。若当时已有 \(P=Gc^2\) 这个锚，他会更自然地追问：也许不是 \(G\) 在变，而是 \(c\) 在变？或两者都变而乘积不变？1938 年他确实考虑过 \(c\) 的变化，但没有走远。</p>
+<p><strong>4. 为什么被错过去</strong></p>
 <blockquote>
-<p><strong>“爱因斯坦是思考这个问题最深的人。他当时没点出来，就错过去了。很多人的思考深度或探究深度不到爱因斯坦的级别，所以这个问题就错过去了。”</strong></p>
+<p>“爱因斯坦是思考这个问题最深的人。他当时没点出来，就错过去了。”</p>
 </blockquote>
-<ul>
-<li>只有爱因斯坦有足够的权威和深度去质疑 \(G\) 的独立性；</li>
-<li>但他没有走出那半步，因为他被“静态宇宙”的范式所禁锢；</li>
-<li>其他人（包括狄拉克）的思考深度不足以填补爱因斯坦留下的这个空白；</li>
-<li>于是，\(G\) 和 \(c\) 的恒定性作为“默认假设”被固化了一个世纪。</li>
-</ul>
-<p><strong>作者的结论</strong>：\(Gc^2 = P\) 这个关系“已然内嵌在场方程之中”，只是被静态宇宙的认知框架遮蔽了。这既是对爱因斯坦的敬意，也是对其历史局限性的客观揭示。</p>
+<p>只有他有足够的权威与深度去质疑 \(G\) 的独立性，却被静态宇宙范式禁锢；其他人的思考深度不足以填补这个空白。于是 \(G\) 与 \(c\) 的恒定性被默认了一个世纪。</p>
+<p><strong>作者的结论</strong>：结合本次新增的几何论证，\(Gc^2=P\) 不是“内嵌在场方程里”这么含糊的一句话，而是<strong>内嵌在黎曼几何的刚度结构里</strong>——只是被静态宇宙的认知框架遮蔽了。</p>
 <hr />
-<h3>第三部分：Friedmann 层面的解读——\(P\) 是密度、膨胀率与光速的锁定常数</h3>
-<p>这是 V2.4 新增的核心内容。作者指出，\(P\) 的含义在 Friedmann 框架下会变得更加清晰。这不是理论的扩展，而是同一公设在宇宙膨胀层面上的重读。</p>
-<p><strong>第 1 步：标准 Friedmann 方程</strong>
+<h3>第五部分：Friedmann 层面的解读——\(P\) 锁定密度、膨胀率与光速</h3>
+<p><strong>第 1 步：标准 Friedmann 方程</strong></p>
 \[
 H^2(t) = \frac{8\pi G}{3}\rho_{\scriptscriptstyle\mathrm{F}}(t) + \cdots
 \]
-此为 <strong>Eq. (8.6)</strong>。在这里，\(G\) 被当作固定常数，宇宙膨胀的全部负担都落在 \(\rho_{\scriptscriptstyle\mathrm{F}}(t)\) 上。</p>
-<p><strong>第 2 步：代入宏观公设</strong>
-将 \(G(t) = P/c(t)^2\) 代入同一方程：
+<p>此为 <strong>Eq. (8.6)</strong>。这里 \(G\) 是固定常数，膨胀的全部负担落在 \(\rho_{\scriptscriptstyle\mathrm{F}}(t)\) 上。</p>
+<p><strong>第 2 步：代入宏观公设</strong></p>
 \[
 H^2(t) = \frac{8\pi P}{3\,c(t)^2}\rho_{\scriptscriptstyle\mathrm{F}}(t) + \cdots
 \]
-此为 <strong>Eq. (8.7)</strong>。常数 \(G\) 消失了，剩下的是膨胀率 \(H(t)\)、平均宇宙密度 \(\rho_{\scriptscriptstyle\mathrm{F}}(t)\) 与光速 \(c(t)\) 三者之间由不变量 \(P\) 锁定的关系。</p>
-<p><strong>第 3 步：重排给出 \(P\) 的显式形式</strong>
+<p>此为 <strong>Eq. (8.7)</strong>。\(G\) 消失了，剩下 \(H(t)\)、\(\rho_{\scriptscriptstyle\mathrm{F}}(t)\)、\(c(t)\) 三者由 \(P\) 锁定。</p>
+<p><strong>第 3 步：重排</strong></p>
 \[
 P \sim \frac{H^2(t)\,c(t)^2}{\rho_{\scriptscriptstyle\mathrm{F}}(t)}
 \]
-此为 <strong>Eq. (8.8)</strong>。读这个形式，\(P\) 既不是密度，也不是速度，也不是曲率，而是把它们绑定在一起的不变乘积。</p>
-<p><strong>第 4 步：量纲分解</strong>
-从 \([Gc^2] = \mathrm{L^5 M^{-1} T^{-4}}\) 出发，可以将其分解为两个物理上可识别的部分：
+<p>此为 <strong>Eq. (8.8)</strong>。\(P\) 既不是密度、不是速度、也不是曲率，而是把它们绑定在一起的不变乘积。</p>
+<p><strong>第 4 步：量纲分解</strong></p>
+<p>从 \([Gc^2]=\mathrm{L^5 M^{-1} T^{-4}}\) 出发：</p>
 \[
-\mathrm{L^5 M^{-1} T^{-4}} = \underbrace{\mathrm{L^3 M^{-1}}}_{\text{逆密度 } 1/\rho} \times \underbrace{\mathrm{L^2 T^{-4}}}_{\text{膨胀率 } H^2 \text{ 与光速 } c^2}
+\mathrm{L^5 M^{-1} T^{-4}} = \underbrace{\mathrm{L^3 M^{-1}}}_{\text{逆密度 }1/\rho}\times\underbrace{\mathrm{L^2 T^{-4}}}_{\text{膨胀率 }H^2\text{ 与光速 }c^2}
 \]
-此为 <strong>Eq. (8.9)</strong>。第一个因子是 \(1/\rho\)，第二个因子携带 \(H^2 c^2\) 的量纲。</p>
-<p><strong>第 5 步：物理图像</strong>
-随着宇宙膨胀，\(\rho_{\scriptscriptstyle\mathrm{F}}(t)\) 减小。在标准框架中，这一减小单独地减缓 \(H(t)\)。在新框架中，同样的减小可以部分被 \(c(t)\) 的增长所吸收，同时 \(G(t) = P/c(t)^2\) 随之下降。三个量不是独立的角色，而是同一个不变关系的三条协调通道。</p>
-<p><strong>一句话总结</strong>：<strong>\(P\) 是宇宙密度 \(\rho_{\scriptscriptstyle\mathrm{F}}(t)\)、宇宙膨胀率 \(H(t)\) 与光速 \(c(t)\) 之间的锁定常数。</strong> 它是当 \(G(t)\) 与 \(c(t)\) 都被允许演化时仍然存活的不变量，也是把修正后的爱因斯坦场方程与 Friedmann 膨胀描述连接起来的量。</p>
+<p>此为 <strong>Eq. (8.9)</strong>。</p>
+<p><strong>第 5 步：物理图像</strong></p>
+<p>密度下降，在标准框架里单独地减缓 \(H(t)\)；在新框架里，同样的下降可以被 \(c(t)\) 的增长部分吸收，而 \(G(t)=P/c^2\) 随之下降。三者不是独立角色，而是同一不变关系的三条协调通道。</p>
+<p><strong>一句话总结</strong>：<strong>\(P\) 是宇宙密度、膨胀率与光速之间的锁定常数。</strong></p>
 <hr />
-<h3>第四部分：物理上——为什么光速变化必然要求一个超光速 LEM-SCDF 场？</h3>
-<p>作者并非随意“引入”LEM-SCDF，而是<strong>通过分析标准模型的物理缺失，推导出它的必然存在</strong>。论证分五步：</p>
-<p><strong>第 1 步：指出标准模型的“因果性缺失”</strong>
-标准模型无法解释一个核心问题：是什么机制确保了全宇宙中飞行光子的红移<strong>严格同步</strong>变化？这在物理上需要一种全局协调机制。</p>
-<p><strong>第 2 步：定义 LEM-SCDF 的功能</strong>
-作者定义了一个宇宙本底场——<strong>光-电-磁同步宇宙暗场（LEM-SCDF）</strong>，其核心功能是：</p>
-<blockquote>
-<p>在保持严格空间均匀性的前提下，实现 \(\mu_0(t)、\varepsilon_0(t)、c(t)\) 三个电磁参数在全宇宙范围内的全局同步演化。</p>
-</blockquote>
-<p><strong>第 3 步：证明 LEM-SCDF 的传播速度必须远超光速</strong>
-作者构造了一个对称性关系式：
+<h3>第六部分：物理上——为什么光速变化必然要求一个全局同步场？</h3>
+<p><strong>第 1 步：标准模型的“因果性缺失”</strong></p>
+<p>标准模型无法解释：是什么机制确保全宇宙飞行光子的红移严格同步演化？这需要一个全局协调机制。</p>
+<p><strong>第 2 步：LEM-SCDF 的功能</strong></p>
+<p>作者引入<strong>光-电-磁同步宇宙暗场（LEM-SCDF）</strong>，其核心功能是在保持严格空间均匀性的前提下，实现 \(\mu_0(t)\)、\(\varepsilon_0(t)\)、\(c(t)\) 的全局同步演化。</p>
+<p><strong>第 3 步：传播速度必须远超光速</strong></p>
 \[
-v_{\scriptscriptstyle\mathrm{LEM}}(t) \cdot \rho_{\scriptscriptstyle\mathrm{F}}(t) = c(t) \cdot \rho_{\scriptscriptstyle\mathrm{P}}(t)
+v_{\scriptscriptstyle\mathrm{LEM}}(t)\cdot\rho_{\scriptscriptstyle\mathrm{F}}(t)=c(t)\cdot\rho_{\scriptscriptstyle\mathrm{P}}(t)
 \]
-此为 <strong>Eq. (8.10)</strong>，等价形式为：
+<p>此为 <strong>Eq. (8.10)</strong>；等价形式</p>
 \[
-v_{\scriptscriptstyle\mathrm{LEM}}(t) = c(t) \cdot \frac{\rho_{\scriptscriptstyle\mathrm{P}}(t)}{\rho_{\scriptscriptstyle\mathrm{F}}(t)}
+v_{\scriptscriptstyle\mathrm{LEM}}(t)=c(t)\cdot\frac{\rho_{\scriptscriptstyle\mathrm{P}}(t)}{\rho_{\scriptscriptstyle\mathrm{F}}(t)}
 \]
-此为 <strong>Eq. (8.11)</strong>。</p>
-<p>其中：
-- \(\rho_{\scriptscriptstyle\mathrm{F}}(t)\)：弗里德曼宇宙平均密度（宏观、实际）。
-- \(\rho_{\scriptscriptstyle\mathrm{P}}(t)\)：普朗克密度（微观、极限上限）。
-- \(v_{\scriptscriptstyle\mathrm{LEM}}(t)\)：LEM-SCDF 场的传播速度。</p>
-<p>由于 \(\rho_{\scriptscriptstyle\mathrm{P}}(t) \gg \rho_{\scriptscriptstyle\mathrm{F}}(t)\)（普朗克密度比宇宙平均密度高 60 个数量级以上），上式直接推出：
-\[
-v_{\scriptscriptstyle\mathrm{LEM}}(t) \gg c(t)
-\]</p>
-<p><strong>第 4 步：论证超光速不违反相对论</strong>
-作者明确区分：
-- LEM-SCDF <strong>不传递能量和物理信号</strong>，不涉及发射粒子与接收粒子之间的因果关联。
-- 它是一种“全局背景状态的转变”，而非信息传递。
-- 因此，它的超光速特性<strong>不违反狭义相对论的局域光锥因果律</strong>。</p>
-<p><strong>第 5 步：给出 LEM-SCDF 的物理本质</strong>
-- 宇宙中<strong>所有质量和能量</strong>共同参与塑造 LEM 参数的演化。
-- LEM-SCDF 为麦克斯韦电磁学、杨-米尔斯规范场论和爱因斯坦广义相对论提供了一个<strong>统一的底层物理框架</strong>。
-- 它不是理论上的“装饰”，而是<strong>红移现象本身所要求的因果闭合</strong>。</p>
-<p><strong>附注：量子纠缠的物理本体论</strong>
-作者进一步指出，\(v_{\scriptscriptstyle\mathrm{LEM}}(t)\) 正是支配量子纠缠的速度。爱因斯坦与玻尔争论了半个世纪的“鬼魅超距作用”，在 LEM-SCDF 框架下获得了物理本体：LEM-SCDF 场本身就是量子纠缠在宇宙尺度上全局同步的媒介。</p>
+<p>此为 <strong>Eq. (8.11)</strong>。由 \(\rho_{\scriptscriptstyle\mathrm{P}}\gg\rho_{\scriptscriptstyle\mathrm{F}}\)（高出数十个数量级）直接推出 \(v_{\scriptscriptstyle\mathrm{LEM}}\gg c\)。</p>
+<p><strong>第 4 步：超光速不违反相对论</strong></p>
+<p>作者区分：该场是“宇宙本底状态的整体转变”，不传递能量与物理信号，不构成发射与接收粒子之间的因果关联，故不违反局域光锥因果律。</p>
+<p><strong>第 5 步：物理本质</strong></p>
+<p>所有质量与能量共同塑造 LEM 参数的演化；该场为麦克斯韦电磁学、杨-米尔斯规范场论与广义相对论提供统一底层框架；它不是理论装饰，而是红移现象本身要求的因果闭合。</p>
+<p><strong>附注</strong>：作者进一步主张 \(v_{\scriptscriptstyle\mathrm{LEM}}\) 正是支配量子纠缠的速度，为“鬼魅超距作用”给出物理本体。（此段属作者的表述选择，本次修订未改动。）</p>
 <hr />
-<h3>第五部分：UFT 路径——避开引力量子化的死结</h3>
-<p>这是 Section 8 在物理意涵上的延伸。传统统一场论研究长期受两大障碍困扰：<strong>引力量子化</strong>与<strong>光子散射问题</strong>。</p>
-<p><strong>第 1 步：引力量子化的障碍</strong>
-广义相对论与标准杨-米尔斯规范场框架存在结构性不相容，常规量子化方案不可行。</p>
-<p><strong>第 2 步：本文的替代路径</strong>
-修正后的 \(G_{\mu\nu}\) 方程放弃了常数 \(G\)，改用随时间演化的 \(c(t)\) 变量。通过转向 LEM 场量子化，这一修正后的曲率表述可能为绕过引力量子化困境提供可行替代。</p>
-<p><strong>第 3 步：宏观与微观的形式连接</strong>
-结合 Eq. (8.5) 与 Eq. (1.6)，可以在宏观引力部门与微观量子领域之间建立形式连接：
+<h3>第七部分：UFT 路径——避开引力量子化的死结</h3>
+<p><strong>第 1 步：两大障碍</strong></p>
+<p>引力量子化（GR 与杨-米尔斯框架结构性不相容）与光子散射问题。</p>
+<p><strong>第 2 步：本文的替代路径</strong></p>
+<p>修正后的 \(G_{\mu\nu}\) 方程放弃常数 \(G\)，改用 \(c(t)\)；通过转向 LEM 场量子化，可能为绕过引力量子化提供可行替代。</p>
+<p><strong>第 3 步：宏观与微观的形式连接</strong></p>
 \[
-P = \frac{G_{\mu\nu}}{8\pi \mu_0(t)^3 \cdot \varepsilon_0(t)^3 \cdot T_{\mu\nu}} = \frac{c(t)^6 \cdot G_{\mu\nu}}{8\pi \cdot T_{\mu\nu}} = \frac{\hbar(t)^4 \cdot \rho_{\scriptscriptstyle\mathrm{P}}(t)}{m_{\scriptscriptstyle\mathrm{P}}(t)^6}
+P = \frac{G_{\mu\nu}}{8\pi \mu_0^3 \varepsilon_0^3 T_{\mu\nu}} = \frac{c(t)^6 G_{\mu\nu}}{8\pi T_{\mu\nu}} = \frac{\hbar(t)^4 \rho_{\scriptscriptstyle\mathrm{P}}(t)}{m_{\scriptscriptstyle\mathrm{P}}(t)^6}
 \]
-此为 <strong>Eq. (8.12)</strong>。方程左边是时空曲率与质能的语言，右边是普朗克尺度量的语言。这是全文首次把广义相对论与量子力学的语言放在同一等式两侧。</p>
-<p><strong>第 4 步：爱因斯坦 1920 年莱顿演讲的呼应</strong>
-作者引用了爱因斯坦 1920 年在莱顿大学的演讲《以太与相对论》，指出爱因斯坦本人也认为：
-- 时空不是空的几何背景，几何本身是时空的物理属性；
-- 不存在没有物质属性的“真空”，真空是具有可变物理结构的连续介质；
-- 没有以太的空间是不可想象的。</p>
-<p>作者同意爱因斯坦的追求，但不同意他把电磁场视为“次级现象”。在 LEM-SCDF 的物理图像中，两种场在量子层面是内在统一的，而量子化的 LEM-SCDF 本身已经包含了时空曲率。这暗示电磁学可能是这一综合中更基础的一方，而 LEM-SCDF 本身与普朗克尺度的全局量子场论相统一。</p>
-<p><strong>第 5 步：光子散射问题的化解</strong>
-标准 \(\Lambda\)CDM 假设高温原初宇宙与恒定的现今 \(c\)，产生强烈的光子散射，阻碍早期粒子组装与强子化。Magueijo 的早期 VSL 模型假设早期光速远大于现今 \(c\)，但这反而放大了光子相互作用率，加剧了散射障碍。</p>
-<p>在生长-\(c(t)\) 框架下，这个问题通过 <strong>ZLZT（零光速-零温度）原初宇宙</strong>假设得到解决：光速与温度都趋近于零。这一初始条件移除了标准宇宙学与传统 VSL 理论中固有的强烈光子散射。</p>
+<p>此为 <strong>Eq. (8.12)</strong>。左边是曲率与质能的语言，右边是普朗克量的语言。</p>
+<p>（按第 7 节的标度 \(\hbar\propto c^2\)、\(\rho_{\scriptscriptstyle\mathrm{P}}\propto c^7\)、\(m_{\scriptscriptstyle\mathrm{P}}\propto c^{5/2}\)，右端幂次为零，与左端的 \(P\) 恒定相互印证。严格说这是一个一致性校验，而非独立推导。）</p>
+<p><strong>第 4 步：爱因斯坦 1920 年莱顿演讲</strong></p>
+<p>作者引述：时空不是空的几何背景；不存在没有物质属性的真空；真空是具有可变结构的连续介质；没有以太的空间不可想象。作者同意其追求，但不同意把电磁场视为“次级现象”——在 LEM-SCDF 图像中，两者在量子层面内在统一，电磁学可能是更基础的一方。</p>
+<p><strong>第 5 步：光子散射问题的化解</strong></p>
+<p>标准 \(\Lambda\)CDM 的高温原初宇宙产生强烈光子散射，阻碍强子化；Magueijo 的 VSL 把早期 \(c\) 放大，反而加剧散射。生长-\(c(t)\) 框架用 <strong>ZLZT（零光速-零温度）</strong> 原初态解决：光速与温度同时趋近于零，从源头移除散射障碍。</p>
 <hr />
-<h3>总结：四段式论证结构</h3>
+<h3>总结：六段式论证结构</h3>
 <table>
 <thead>
 <tr>
@@ -1546,28 +1593,48 @@ P = \frac{G_{\mu\nu}}{8\pi \mu_0(t)^3 \cdot \varepsilon_0(t)^3 \cdot T_{\mu\nu}}
 </thead>
 <tbody>
 <tr>
+<td style="text-align: left;"><strong>几何必然性</strong></td>
+<td style="text-align: left;">刚度 \(S=c^4/G\)；\(\kappa_E\)、\(\kappa_m\) 只差 \(c^2\)；恒等式 \(S\kappa_m=8\pi c^2\)</td>
+<td style="text-align: left;">三者只能独立取定一个；\(S\propto c^6\Leftrightarrow n=-2\)，\(Gc^2=P\) 是被几何逼出来的</td>
+</tr>
+<tr>
 <td style="text-align: left;"><strong>数学修正</strong></td>
-<td style="text-align: left;">将 \(G(t) = P/c(t)^2\) 代入场方程，得到 \(G_{\mu\nu} = 8\pi P / c^6 \cdot T_{\mu\nu}\)</td>
-<td style="text-align: left;">场方程与牛顿极限自洽，排除其他幂律</td>
+<td style="text-align: left;">代入得 \(G_{\mu\nu}=8\pi P/c^6\cdot T_{\mu\nu}\)；质量密度记法下曲率 \(\propto c^{-4}\)</td>
+<td style="text-align: left;">场方程不改结构，只让换算常数呼吸；\(c\) 恒定时逐项退回 GR</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>守恒记账</strong></td>
+<td style="text-align: left;">保留 Bianchi；\(\Lambda_{\rm eff}\) 承接 \(4(\partial\ln c)T\) 的差额</td>
+<td style="text-align: left;">物质守恒、能量不守恒、GR 不动；加速膨胀是记账的观测面</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>史学分析</strong></td>
-<td style="text-align: left;">爱因斯坦本可在 1915 年迈出半步定义 \(P\)；但被静态宇宙范式禁锢；狄拉克 1937 年因此错失了发现 \(c\) 可变的机会</td>
+<td style="text-align: left;">爱因斯坦本可在 1915 年迈出半步；狄拉克 1937 年因此错位</td>
 <td style="text-align: left;">\(G\) 的恒定只是历史惯性，非理论必然</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Friedmann 解读</strong></td>
-<td style="text-align: left;">\(P\) 是密度、膨胀率与光速的锁定常数；量纲分解为 \(1/\rho \times H^2 c^2\)</td>
-<td style="text-align: left;">\(P\) 把修正场方程与宇宙膨胀描述连接起来</td>
+<td style="text-align: left;">\(P\) 是密度、膨胀率与光速的锁定常数（\(1/\rho\times H^2c^2\)）</td>
+<td style="text-align: left;">修正场方程与宇宙膨胀描述被同一不变量连接</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>物理必然性</strong></td>
-<td style="text-align: left;">标准模型缺乏全局同步机制；构造 LEM-SCDF，证明 \(v_{\scriptscriptstyle\mathrm{LEM}} \gg c\)</td>
-<td style="text-align: left;">超光速同步场是维持电磁参数全局一致性的唯一物理出口</td>
+<td style="text-align: left;">标准模型缺全局同步机制；\(v_{\scriptscriptstyle\mathrm{LEM}}\gg c\)</td>
+<td style="text-align: left;">全局同步场是维持电磁参数一致的唯一物理出口</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Section 8 的整体方法论是：数学上“不动结构，只换变量”；历史上“还原语境，揭示被错过的转折点”；宇宙学上“在 Friedmann 层面重读 \(P\) 的锁定作用”；物理上“缺失即必须”——因为标准模型解释不了全球同步，所以 LEM-SCDF 必然存在。</strong> 这不是一个额外假说，而是对“光子如何知道宇宙在膨胀”这一核心问题的物理闭合。而那个被错过的历史转折点——爱因斯坦 1915 年的“半步之遥”——正是这篇论文试图在今天补上的那一步。</p>
+<p><strong>Section 8 的整体方法论</strong>：几何上“一条关系三张面孔”；数学上“不动结构，只换变量”；守恒上“差额有主，不碰恒等式”；历史上“还原语境，揭示被错过的半步”；宇宙学上“在 Friedmann 层面重读锁定作用”；物理上“缺失即必须”。这不是叠加假说，而是对“光子如何知道宇宙在膨胀”这一问题的物理闭合。</p>
+<hr />
+<h3>同步说明：本次修订相对上一版导读的差异</h3>
+<ol>
+<li>新增 <strong>Eq. (8.1a)–(8.1c)</strong>：刚度、两条响应系数、恒等式与三面等价，构成“为什么只能是 \(Gc^2=P\)”的正面论证。</li>
+<li>改写 (8.2) 之后一段：区分能量密度与质量密度两种读法，新增 <strong>Eq. (8.2a)</strong>；曲率放大由 \(25^6/1100^6\) 统一为 \(25^4/1100^4\)。</li>
+<li>改写“排除其他幂律”一段：旧说法“无法保持一致”不成立（代数上任何幂次都通得过）；新说法是“仅在物理上排除，因其刚度律接不上 \(F_P\propto c^6\)、\(r_s\propto c^{-4}\)”。</li>
+<li>新增 <strong>Eq. (8.3a)–(8.3d)</strong> 与整节“守恒记账”，明确 \(\Lambda_{\rm eff}\) 的角色与 \(u\propto c^2/a^3\)、\(u\propto c^6/a^3\) 两支的取舍。</li>
+<li>在“修正场方程的洞见”一段补一句：Einstein 方程缺的那个自由度，正是 \(\Lambda_{\rm eff}(t)\)，其取值由物质守恒定死。</li>
+<li>未改动 LEM-SCDF 与量子纠缠两段，保持作者原有表述。</li>
+</ol>
         </div>
     </section>
     

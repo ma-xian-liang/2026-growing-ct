@@ -2915,7 +2915,7 @@
 	
 	
 	
-	
+		
 	\section*{
 		\begin{center}
 			8. 修正后的 $\boldsymbol{G_{\mu\nu}}$、常数 $\boldsymbol{P}$ \\
@@ -2939,6 +2939,34 @@
 	
 	\medskip
 	\bigskip
+	\textbf{为何这一公设是被黎曼几何逼出来的}\,\,\,
+	在黎曼几何中，爱因斯坦--希尔伯特作用量只带一个系数，
+	\[
+	S_{\rm EH}=\frac{c^4}{16\pi\tinysp G}\int R\sqrt{-g}\,d^4x\,\,,
+	\]
+	于是组合 $S\equiv c^4/G$ 具有直接的几何含义：它就是时空自身的弹性模量，量纲上它是一个力，数值上等于普朗克力 $F_P=c^4/G$。相应地，场方程是一条响应律：曲率 $=$ 源 $/$ 刚度。由于源既可以记成能量密度 $u$，也可以记成质量密度 $\rho$，而二者由汇率 $u=\rho\tinysp c^2$ 相连，于是有两个响应系数，
+	\[
+	\kappa_E=\frac{8\pi\tinysp G}{c^{4}}=\frac{8\pi}{S}\,,\qquad
+	\kappa_m=\frac{8\pi\tinysp G}{c^{2}}=\kappa_E\tinysp c^2\,.  \eqno(8.1a)
+	\]
+	二者的乘积是一个恒等式，而不是动力学定律：
+	\[
+	S \cdot \kappa_m=\frac{c^{4}}{G}\cdot\frac{8\pi\tinysp G}{c^{2}}=8\pi\tinysp c^2\,.  \eqno(8.1b)
+	\]
+	式 (8.1b) 只依赖两个事实：几何只容许一个刚度系数；物质与能量恰好相差一个汇率 $c^2$。因此 $S$、$\kappa_m$ 与 $Gc^2$ 三者之中至多只能有一个被独立取定，另外两个便随之自动确定。这正是 $G(t)\tinysp c(t)^2=P$ 的确切含义：它不是强加给广义相对论的一条额外假设，而是让这一换算常数演化、同时使理论中每一条几何陈述都保持原义时唯一可行的方式。
+	
+	\medskip
+	对幂律 $G\propto c^{n}$，有 $S\propto c^{4-n}$ 与 $\kappa_m\propto c^{n-2}$。第 7 节与第 9 节通篇所用的两个标度，即刚度按 $S\propto c^{6}$ 增长（等价于表 4 中的 $F_P\propto c^{6}$）、单位质量密度的曲率按 $\kappa_m\propto c^{-4}$ 衰减（等价于式 (1.11) 中的 $r_s\propto c^{-4}$），当且仅当 $n=-2$ 时同时成立。因此这一公设的物理内容可以用三种等价方式陈述：
+	\[
+	G\tinysp c^2=\boldsymbol{P}\quad\Longleftrightarrow\quad S=\frac{c^{4}}{G}=\frac{c^{6}}{P}\propto c^{6}\quad\Longleftrightarrow\quad \kappa_m=\frac{8\pi\tinysp P}{c^{4}}\propto c^{-4}\,.  \eqno(8.1c)
+	\]
+	这三者不是三条公设，而是同一条关系的三个面。合起来它们只说明一件事：随着光速上升，真空变得更硬，同样一团物质弯出的时空便更少。
+	
+	\medskip
+	当 $c$ 被当作常数时，$P$ 退化为固定的乘积 $G_0c_0^2$，刚度 $S$ 与响应 $\kappa_m$ 都成为常数，式 (8.2)--(8.7) 便逐项退化为爱因斯坦原来的场方程与标准的弗里德曼方程。因此广义相对论是本框架的一个精确极限。
+	
+	\medskip
+	\bigskip
 	\textbf{修正后的 $\boldsymbol{G_{\mu\nu}}$ 方程}\,\,\,
 	把上述公设代入式 (1.9) 所定义的爱因斯坦曲率场方程~\cite{Einstein:632320}，得到：
 	$$
@@ -2946,7 +2974,11 @@
 	$$
 	
 	\smallskip
-	在式 (8.2) 中，$T_{\mu\nu}$ 表示描述质能分布的能量—动量张量。虽然早期宇宙 $T_{\mu\nu}$ 的完整形式无法精确确定，但请注意：若早期星系形成时期（$1+z=25$）与 CMB 时期（$1+z=1100$）的光速分别为今日光速 $c_0$ 的 $1/25$ 与 $1/1100$，则时空曲率将极其巨大，其量级为 $25^6\approx 2.4\times 10^{8}$ 或 $1100^6\approx 1.8\times 10^{18}$。
+	在式 (8.2) 中，$T_{\mu\nu}$ 表示描述质能分布的能量—动量张量。这里必须分清两种等价的读法。以能量密度 $u$ 书写时，响应系数为 $\kappa_E=8\pi G/c^4=8\pi P/c^6$；以质量密度 $\rho$ 书写时（如式 (8.3) 那样），它是 $\kappa_m=8\pi G/c^2=8\pi P/c^4$。二者恰好相差一个因子 $c^2$，而那正是汇率 $E=mc^2$。由于给定质量分布所产生的曲率才是具有直接物理意义的量，我们把它按质量密度形式写出：
+	\[
+	\frac{R(t)}{R_0}=\frac{\rho_m(t)}{\rho_{m,0}}\left(\frac{c_0}{c(t)}\right)^{4}\,. \eqno(8.2a)
+	\]
+	于是，对于与今日相当的质量分布，早期星系形成时期（$1+z=25$，$c=c_0/25$）与 CMB 时期（$1+z=1100$，$c=c_0/1100$）的时空曲率分别被放大 $25^4\approx 3.9\times10^{5}$ 倍与 $1100^4\approx 1.5\times10^{12}$ 倍。
 	
 	\medskip
 	原初时期如此极端的时空曲率，在物质与天体之间引发了强耦合，进而要求这些天体用极长的时标才能达到弛豫平衡。因此，早期时期的时空曲率（由爱因斯坦张量 $G_{\mu\nu}$ 反映）极为巨大，并在相继的宇宙时代中呈现定性的递减趋势：CMB 时期 $z_0$、早期星系形成时期 $z_1$、宇宙正午时期 $z_2$，以及太阳系形成时期 $z_3$。
@@ -2962,17 +2994,40 @@
 	此处，$M_{\mu\nu}$ 表示物质的密度分布。
 	
 	\medskip
-	在公设 $G(t)\tinysp c(t)^2={P}$ 之下，比较式 (8.2) 与式 (8.3) 可见，两式右端在物理上完全一致。这表明关系 $\boldsymbol{G\tinysp c^2=P}$ 以\textbf{\textit{某种方式}}本就内嵌于爱因斯坦场方程之中。
+	在公设 $G(t)\tinysp c(t)^2={P}$ 之下，从式 (8.2) 到式 (8.3) 的一步只用到汇率 $u=\rho\tinysp c^2$。因此它是一个代数恒等式，对任何幂律 $G\propto c^{n}$ 都成立，指数只是重新出现在系数里。两种形式之间的一致性本身并不能单独挑出 $G\tinysp c^2=P$；真正挑出它的是几何恒等式 (8.1b) 与唯一一条物理要求 (8.1c)，即 $S\propto c^{6}$ 且 $\kappa_m\propto c^{-4}$。这表明关系 $\boldsymbol{G\tinysp c^2=P}$ 以\textbf{\textit{某种方式}}本就内嵌于黎曼几何与爱因斯坦场方程之中。
 	
 	\medskip
-	反之，若采用诸如 $G(t)\tinysp c(t)={P}$、$G(t)\tinysp c(t)^3={P}$ 或 $G(t)\tinysp c(t)^4={P}$ 之类其他幂律形式，这种一致性便不复存在。尽管与 $G(t)$ 相关的量在纯计算的意义上是数学上容许的，它们却缺乏物理上合理的解释。因此，本工作不再进一步讨论这些替代幂律形式。
-	
+	否则，如果采用诸如 $G(t)\tinysp c(t)={P}$、$G(t)\tinysp c(t)^3={P}$ 或 $G(t)\tinysp c(t)^4={P}$ 之类的替代幂律形式，这种一致性便会消失。尽管与 $G(t)$ 相关的量在纯计算意义下在数学上是容许的，但它们缺乏物理上合理的解释。因此，本工作不再进一步讨论这类替代幂律形式。
+		
 	\medskip
 	利用式 (7.1) 所定义的麦克斯韦方程组替换式 (8.2) 中的 $c(t)^6$，我们得到修正 $G_{\mu\nu}$ 方程一个涉及 $\mu_0(t)$ 与 $\varepsilon_0(t)$ 的关联形式，如下：
 	$$
 	G_{\mu\nu} = 8\pi\tinysp P\cdot \mu_0(t)^3\cdot \varepsilon_0(t)^3\cdot T_{\mu\nu} \,\,   \eqno(8.4)
 	$$
 	
+	
+	\medskip
+	\bigskip
+	\textbf{守恒记账：物质、能量与 $\boldsymbol{\Lambda_{\rm eff}}$}\,\,\,
+	由于 $\nabla_\mu G^{\mu\nu}\equiv0$ 是几何恒等式，修正后的方程不可能对其源项不作交代。对场方程取散度，并容许一个含时的真空项，可得
+	\[
+	G_{\mu\nu}+\Lambda_{\rm eff}(t)\tinysp g_{\mu\nu}=\frac{8\pi\tinysp P}{c(t)^{6}}T_{\mu\nu}\,,  \eqno(8.3a)
+	\]
+	\[
+	\nabla_\mu T^{\mu\nu}=6\,(\partial_\mu\ln c)\,T^{\mu\nu}-\frac{c^{6}}{8\pi\tinysp P}\,\partial^{\nu}\Lambda_{\rm eff}\,.  \eqno(8.3b)
+	\]
+	式 (8.3b) 右端第一项是保曲率支：它对应 $u\propto c^{6}/a^{3}$，即能量密度增长得恰好足以在 $c$ 上升时使 $G_{\mu\nu}\propto u/c^{6}$ 保持不变。这一支与第 9 节的物质守恒公设不相容，因此被弃。
+	
+	\medskip
+	物质守恒要求的是 $\rho_{\rm aps}\tinysp a^{3}=\mathrm{const}$，配合 $u=\rho_{\rm aps}\tinysp c^{2}$，这给出
+	\[
+	u\propto \frac{c^{2}}{a^{3}}\quad\Longrightarrow\quad G_{\mu\nu}\propto\frac{u}{c^{6}}\propto\frac{c^{-4}}{a^{3}}\,.  \eqno(8.3c)
+	\]
+	这正是第 7 节的物理图景：给定质量分布所产生的曲率按 $c^{-4}$ 衰减，于是时空曲率从 $z_0$ 经 $z_1$、$z_2$ 到 $z_3$ 单调下降。把式 (8.3c) 与几何要求 (8.3b) 相比，尚缺 $4\,(\partial_\mu\ln c)T^{\mu\nu}$ 一项；它不是一个自由参数，而是由 $\rho_{\rm aps}\tinysp a^{3}=\mathrm{const}$ 定死的，并由真空项承担：
+	\[
+	\frac{c^{6}}{8\pi\tinysp P}\,\partial^{\nu}\Lambda_{\rm eff}=4\,(\partial_\mu\ln c)\,T^{\mu\nu}\,.  \eqno(8.3d)
+	\]
+	一言以蔽之：把越来越硬的时空弯折，需要付出越来越多的能量，其差额记在 LEM-SCDF 的应力账上。物质守恒，能量不守恒，比安奇恒等式原封不动，而今日宇宙的加速膨胀不是一条额外假设，而是这笔记账项的观测面貌。
 	
 	\medskip
 	\bigskip
@@ -2983,7 +3038,7 @@
 	爱因斯坦的原始场方程构成一个纯粹单向的几何响应模型。由 $T_{\mu\nu}$ 描述的一切质能分布变化，都只通过时空曲率 $G_{\mu\nu}$ 来平衡，没有任何额外的物理自由度可以分担这一动力学负担。
 	
 	\medskip
-	与此相对，我们的修正框架建立了一个闭环调控系统。时空曲率 $G_{\mu\nu}$ 与含时光速 $c(t)$ 协同作用，共同响应并平衡 $T_{\mu\nu}$ 的动态变化。
+	与此相对，我们的修正框架建立了一个闭环调控系统。时空曲率 $G_{\mu\nu}$ 与含时光速 $c(t)$ 协同作用，共同响应并平衡 $T_{\mu\nu}$ 的动态变化。爱因斯坦方程所缺少的那个额外物理自由度，正是式 (8.3a) 中的真空项 $\Lambda_{\rm eff}(t)$；它的数值由物质守恒条件定死，而不是留作自由。
 	
 	\medskip
 	由于 $c(t)$ 由真空电磁参数 $\mu_0(t)$ 与 $\varepsilon_0(t)$ 决定，整个宇宙系统便有效地把微观强相互作用的质源、大尺度的时空几何效应，以及底层的真空电磁规则连接起来。这一动力学过程中的所有物理变量，都严格受不变量宇宙常数 $P$ 的约束。
@@ -3029,7 +3084,7 @@
 	\[
 	H^2(t) = \frac{8\pi G}{3}\rho_{\scriptscriptstyle\mathrm{F}}(t) + \cdots \,\,.  \eqno(8.6)
 	\]
-		
+	
 	\medskip
 	此处 $G$ 被当作固定常数，于是宇宙膨胀的全部负担都只落在 $\rho_{\scriptscriptstyle\mathrm{F}}(t)$ 上。当宇宙稀释时，$H(t)$ 必然相应减小。把宏观公设 $G(t)=P/c(t)^2$ 代入同一方程，则得到一种结构上不同的平衡：
 	\[
@@ -3064,10 +3119,10 @@
 	
 	\medskip
 	因此，我们可以用一句话概括 $P$ 的角色：\textit{$\boldsymbol{P}$ 是宇宙密度 ${\rho_{\scriptscriptstyle\mathrm{F}}(t)}$、宇宙膨胀速率 $H(t)$ 与光速 $c(t)$ 之间的锁合常数}。它是在容许 $G(t)$ 与 $c(t)$ 演化之后依然存留的不变量，也是把修正后的爱因斯坦场方程与宇宙膨胀的弗里德曼描述联系起来的那一量。
-
-
-
-		
+	
+	
+	
+	
 	\medskip
 	\bigskip
 	\textbf{LEM-SCDF 场}\,\,\,
@@ -3137,8 +3192,8 @@
 	作为进一步探索的一个尝试性方向，我们指出：结合式 (8.5) 与式 (1.6)，可以在宏观引力部分与微观量子领域之间建立一种形式上的联系：
 	\[
 	\boldsymbol{P} \thinspace = \thinspace \dfrac{G_{\mu\nu}}{8\pi\tinysp \mu_0(t)^3\cdot \varepsilon_0(t)^3\cdot T_{\mu\nu}}
-	 \thinspace = \thinspace \dfrac{c(t)^6 \cdot G_{\mu\nu}}{8\pi \cdot T_{\mu\nu}}
-	 \thinspace = \thinspace \dfrac{\hbar(t)^4 \cdot \rho_{\scriptscriptstyle\mathrm{P}}(t)}{m_{\scriptscriptstyle\mathrm{P}}(t)^6} \,\,\,. \eqno(8.12)
+	\thinspace = \thinspace \dfrac{c(t)^6 \cdot G_{\mu\nu}}{8\pi \cdot T_{\mu\nu}}
+	\thinspace = \thinspace \dfrac{\hbar(t)^4 \cdot \rho_{\scriptscriptstyle\mathrm{P}}(t)}{m_{\scriptscriptstyle\mathrm{P}}(t)^6} \,\,\,. \eqno(8.12)
 	\]
 	
 	\medskip
@@ -3156,20 +3211,20 @@
 	\end{itemize}
 	
 	在反思引力场与电磁场的关系时，爱因斯坦指出：引力场与空间本身不可分离，而“完全可以设想某一部分空间没有电磁场；因此与引力场相反，电磁场似乎只是一种次级现象”。他随即表达了这样的愿望：“{\textit{如果我们能够成功地把引力场与电磁场理解为同一种统一构型，那将是一个巨大的进步；那时，以太与物质之间的对立便会消融}}。”
-		
+	
 	\medskip
 	我赞同爱因斯坦的愿望，但不赞同他把电磁场视为次级现象的判断。在我们所设想的 LEM-SCDF 物理图景中，这两种场在量子层面本质上是统一的；量子化后的 LEM-SCDF 本身已把时空曲率包含在内，这提示电磁学或许是这一综合中更为基本的伙伴；而 LEM-SCDF 本身则在普朗克尺度上与一种全局量子场论相统一。不过，对其中底层物理的详细阐述超出当前讨论的范围，因为这一框架仍不完整，尚需进一步发展。\enspace$\triangleleft \triangleleft \triangleleft$
 	
-
+	
 	\bigskip
 	第二个关键问题是光子散射问题。标准 \(\Lambda\)CDM 宇宙学假设一个炎热原初宇宙，且今日 \(c\) 恒定，这会产生强烈的光子散射，阻碍早期的粒子组装与强子化。宇宙从不透明等离子体到透明介质的转变，受若干耦合散射过程支配，例如自由电子上的汤姆孙散射与中性氢上的瑞利散射，现有文献对此已有记载~\cite{Coulton:2021}。
 	
 	\medskip
 	为解决视界疑难与平坦性疑难，Magueijo 提出了一个早期 VSL（变光速）模型~\cite{Magueijo:2003}，其中假定早期宇宙的光速远比今日的 \(c\) 为大。然而这一拟设放大了光子相互作用率与平均自由程，反而加剧了强子化与中性原子形成所面临的散射壁垒——而这恰恰是一个成功的宇宙学必须解决的问题。
-			
+	
 	\medskip
 	在增长-\(c(t)\) 框架内，该问题通过所设定的 \textit{ZLZT}（零光速与零温度）原初宇宙而得到处理：其中光速与温度都渐近趋于零。这一初始条件消除了标准宇宙学与传统 VSL 理论所固有的强烈光子散射。
-		
+	
 	
 	\medskip
 	\bigskip
@@ -4361,17 +4416,18 @@
 	% 若希望这一页也随正文放宽 20%，删掉下一行即可。
 	\linespread{1}\selectfont
 		
-	\vskip 0.6in
+
+	\begin{footnotesize}
 	\noindent
-	XianLiang Ma\\[10pt]
-	首席量化架构师\\[2pt]
-	Beijing DeepQuant.AI Technologies Co., Ltd\\[2pt]
-	中国 北京市朝阳区 100029\\[10pt]
-	电子邮箱：maxianliang@gmail.com\\[10pt]
+	XianLiang Ma\\[6pt]
+	首席量化架构师\\[1pt]
+	Beijing DeepQuant.AI Technologies Co., Ltd\\[1pt]
+	中国 北京市朝阳区 100029\\[6pt]
+	电子邮箱：maxianliang@gmail.com\\[6pt]
 	2026 年 6 月 13 日
+	\end{footnotesize}
 	
 	\vskip 0.1in
-
 	
 	\begin{footnotesize}
 		% 版权信息块（版本历史 / 引用模板 / 文档指纹）属固定版式，保持原行距 1.0，
@@ -4380,11 +4436,18 @@
 		\linespread{1}\selectfont
 		\vspace{0.1em}
 		\noindent{\color{lightgray}\rule{\linewidth}{0.3pt}}
+		
 		\vspace{0.1em}
 		
 		\noindent
 		版本历史
 		
+		\vspace{0.1em}
+		\texttt{\makebox[3.0em][l]{v2.6}2026-11-25\hspace{1.2em}第 8 节新增“为何这一公设是被黎曼几何逼出来的”}
+		
+		\vspace{0.1em}
+		\texttt{\makebox[3.0em][l]{    }\hspace{6.2em}与“守恒记账：物质、能量与 ${\Lambda_{\rm eff}}$”两小节。}
+				
 		\vspace{0.1em}
 		\texttt{\makebox[3.0em][l]{v2.5}2026-10-20\hspace{1.2em}第 12 节新增“为何刻意回避哈勃张力”。}
 				
